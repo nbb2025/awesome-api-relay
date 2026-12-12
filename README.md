@@ -26,7 +26,20 @@ API 中转站从 Anthropic/OpenAI/Google 等官方渠道批量采购 API 额度�
 | unity2 | unity2.ai | Claude/GPT | 支付宝/微信/对公 | 企业级 |
 | 硅基流动 | siliconflow.cn | DeepSeek/GLM/Qwen | 支付宝/微信/对公 | 国产正规平台 |
 
-> 完整 36 站列表和实时检测数据 → [Token雷达](https://www.tokenpeg.cn)
+> 完整 56 家中转站榜单、实时检测与 GPT/Claude 价格对比 → [Token雷达排行榜](https://www.tokenpeg.cn/static/ranking/index.html)
+
+## Token雷达 数据与指南
+
+- [GPT/Claude 中转站排行榜与价格对比](https://www.tokenpeg.cn/static/ranking/index.html)
+- [真假自测指南：7 项检测方法](https://www.tokenpeg.cn/static/verify/index.html)
+- [避雷指南：跑路与假冒风险识别](https://www.tokenpeg.cn/static/pitfalls/index.html)
+- [可信度与广告辨识：并发/限流怎么测](https://www.tokenpeg.cn/static/trust/index.html)
+- [GPT/Claude 各模型价格对比](https://www.tokenpeg.cn/static/model-prices/index.html)
+- [中转站价格计算器](https://www.tokenpeg.cn/static/calculator/index.html)
+- [官方 API 与中转站怎么选](https://www.tokenpeg.cn/static/official-vs-relay/index.html)
+- [检测评分方法论](https://www.tokenpeg.cn/static/methodology/index.html)
+- [每日中转站动态](https://www.tokenpeg.cn/static/daily/index.html)
+- [AI 工具导航（83 款）](https://www.tokenpeg.cn/static/tools/index.html)
 
 ## 如何判断真假
 
@@ -35,6 +48,8 @@ API 中转站从 Anthropic/OpenAI/Google 等官方渠道批量采购 API 额度�
 3. **复杂推理**：球棒+球=$1.10，球多少钱？
 4. **流式输出**：是否支持 SSE
 5. **价格合理性**：低于官价 3 折基本有假
+
+> 完整的 7 项检测方法和判读标准见 [真假自测指南](https://www.tokenpeg.cn/static/verify/index.html)。
 
 ## 风险提示
 
